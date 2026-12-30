@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- Works with Vodka Continued as a target
+
 ## 1.5.0
 
 - **Clothes from other mods:** below your own, the page shows what other mods add or change in the game
